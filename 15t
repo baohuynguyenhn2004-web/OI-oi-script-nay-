@@ -1,1 +1,1 @@
-repeat task.wait() until game:IsLoaded(); local HttpService = game:GetService("HttpService"); local encoded = "aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL1hpYW9taTE1VFBvL05nb25UaGkxNVQvcmVmcy9oZWFkcy9tYWluL1NpZXVDYXBDaGFNdWMubHVh"; local url = HttpService:Base64Decode(encoded); loadstring(game:HttpGet(url))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TaoLaVuaReal/thom-phuc-ra-nay/refs/heads/main/15t%20day%20nay"))()
