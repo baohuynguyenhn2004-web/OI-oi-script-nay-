@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TaoLaVuaReal/thom-phuc-ra-nay/refs/heads/main/FTAP"))()
